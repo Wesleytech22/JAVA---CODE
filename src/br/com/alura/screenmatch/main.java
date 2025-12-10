@@ -17,4 +17,5 @@ public class main {
         funcionario1.reajustarSalario(10.0);
         funcionario1.exibirInformacoes();
     }
+
 }
