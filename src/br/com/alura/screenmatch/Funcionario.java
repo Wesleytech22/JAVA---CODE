@@ -1,9 +1,9 @@
 package br.com.alura.screenmatch;
 
-public class Funcionario {
-    private String nome;
+public abstract class Funcionario {
+    protected String nome;
     private String cargo;
-    private Double salario;
+    protected Double salario;
     private int controleReajuste;
 
     public Funcionario(String nome, Double salario) {
@@ -40,4 +40,11 @@ public class Funcionario {
             System.out.printf("Novo salario de %s é %.2f %n", nome, salario);
         }
     }
+
+    public void reajustarSalario(){
+        salario += 500;
+        System.out.printf("\nSalario com dissidio da %s é %.2f %n", nome, salario);
+    }
+
+    public abstract void calcularPLR();
 }
